@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Booking Count</title></head>
+<body>
+
+  <h1>Total Bookings</h1>
+  <script>
+      function saveBooking() {
+    const bookings = JSON.parse(localStorage.getItem("bookingData") || "[]");
+    bookings.push({
+      name: document.querySelector("[name='name']").value,
+      seatNumber: document.querySelector("[name='seatNumber']").value
+    });
+    localStorage.setItem("bookings", JSON.stringify(bookings));
+  }
+
+    
+  </script>
+</body>
+</html>
+
+
